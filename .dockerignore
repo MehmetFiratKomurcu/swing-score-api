@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+*.md
+scripts/
+
+# Local dev only; still committed to Git — excluded here so `docker build` does not send it in context.
+docker-compose.yml
