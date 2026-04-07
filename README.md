@@ -1,6 +1,13 @@
 # Swing Score API
 
-Go HTTP API for the Swing Score competition app (Chi, GORM, PostgreSQL). The Vite/React UI is a **separate repository**; point that app at this API with `VITE_API_URL` in production builds.
+Go HTTP API for the Swing Score competition app (Chi, GORM, PostgreSQL).
+
+| | |
+|--|--|
+| **This repo** | [github.com/MehmetFiratKomurcu/swing-score-api](https://github.com/MehmetFiratKomurcu/swing-score-api) |
+| **Frontend (Vite/React)** | [github.com/MehmetFiratKomurcu/swing-score-ui](https://github.com/MehmetFiratKomurcu/swing-score-ui) |
+
+The UI is a separate repository; production builds set `VITE_API_URL` to this API’s HTTPS origin. Configure `CORS_ORIGINS` and `FRONTEND_URL` to match the deployed UI.
 
 Schema is a single SQL migration (`migrations/000001_initial_schema.up.sql`; see `scripts/migrate-up.sh` when using the local Docker Postgres container).
 
